@@ -10,3 +10,6 @@ google-genai==3.12.0
 python-dotenv==1.2.5
 # Tests
 pytest==9.2.0
+# Document cleaning: HTML and PDF
+beautifulsoup4==4.15.0
+pymupdf==2.3
