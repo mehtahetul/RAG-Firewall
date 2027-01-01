@@ -1,0 +1,12 @@
+# Vector search
+chromadb==1.5.9
+# Runs the embedding model and the reranker
+sentence-transformers==6.3.0
+# Keyword search
+rank-bm25==0.2.2
+# Gemini client
+google-genai==3.12.0
+# Loads .env
+python-dotenv==1.2.5
+# Tests
+pytest==9.2.0
